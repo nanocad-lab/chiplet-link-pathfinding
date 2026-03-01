@@ -1,0 +1,9 @@
+[submodule "rs_codec"]
+	path = rs_codec
+	url = https://github.com/nanocad-lab/rs_codec
+[submodule "crcsweep"]
+	path = crcsweep
+	url = https://github.com/nanocad-lab/crcsweep
+[submodule "chiplet-link-assignment"]
+	path = chiplet-link-assignment
+	url = https://github.com/nanocad-lab/chiplet-link-assignment
